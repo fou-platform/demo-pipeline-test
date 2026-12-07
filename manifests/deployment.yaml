@@ -21,7 +21,7 @@ spec:
       containers:
         - name: app
           # CI replaces this tag with the commit SHA of each successful build.
-          image: ghcr.io/fou-platform/demo-pipeline-test:pending
+          image: ghcr.io/fou-platform/demo-pipeline-test:4aa1ef31eaf62d78d5a91f12c1a0eaa9bddec3b5
           ports:
             - containerPort: 8080
           readinessProbe:
