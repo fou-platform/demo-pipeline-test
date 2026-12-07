@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-pipeline-test
+  description: Test repo for the generated pipeline
+  annotations:
+    # The ApplicationSet names the Application after the repo, which equals this name.
+    argocd/app-name: demo-pipeline-test
+    github.com/project-slug: fou-platform/demo-pipeline-test
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/guests
